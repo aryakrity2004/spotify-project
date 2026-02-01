@@ -14,116 +14,44 @@ body{
     width: 100%;
     
 }
-header{
-    background-color: black;
-    padding: 8px 20px;
-    display: flex;
-    justify-content: space-between;
-    position: sticky;
-    top: 0;
-    left: 0;
-    
-    
-}
-.header-left{
-    gap: 25px;
-    display: flex;
-    align-items: center;
-}
-.header-left>figure{
-    padding: 5px;
-}
-.header-left>figure>svg{
-fill: #fff;
-cursor: pointer;
-/* background-color: none; */
-}
-.home-icon{
-    width: 55px;
-    height: 50px;
-border-radius: 50%;
-background-color: #242424;
-display: flex;
-align-items: center;
-justify-content: center;
-cursor: pointer;
- transition: all 0.3s ease;
-}
-.home-icon:hover{
- transform: scale(1.05);
- 
-}
-.home-icon>svg:nth-child(1){
-    width: 25px;
-    fill: white;
-}
-.search-box i{
-    position: absolute;
-    top: 0;
-    left: 0;
-    color: #fff;
-    padding-top: 18px;
-    padding-left: 15px;
-   
-}
-.search-box input::placeholder{
-    color: #ccc;
-    font-size: 18px;
-    padding: 20px;
-}
-.header-left form{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 30px;
-    
-}
-.search-box>svg:nth-child(1){
-    position: absolute;
-    fill: #fff;
-    width: 25px;
-    top: 10px;
-    left: 10px;
-    
-}
-.search-box input{
-    width: 500px;
-    height: 50px;
-    border-radius: 25px;
-    /* border: 1px solid #fff; */
-    padding-left: 40px;
-    background-color: #242424;
-   display: flex;
-   color: white;
-   font-size: 18px;
-}
-.search-box{
-    /* border: 2px solid white; */
-    border-radius: 25px;
-    /* border: 1px solid #ccc; */
-    position: relative;
-    display: flex;
-}
-
 .header-right{
-    border: 1px solid red;
+    /* border: 1px solid red; */
     display: flex;
    align-items: center;
    justify-content: center;
-}
-.header-right form button{
-    text-transform: capitalize;
-    color: #ccc;
-     background-color: #242424;
-     font-size: 16px;
-     padding: 0px 5px;
-}
-.header-right form{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+   gap: 16px;
+   flex-shrink: 0
    
-
+}
+.header-right a button {
+  background: transparent;
+  border: none;
+  color: #b3b3b3;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+.header-right a button:hover {
+  color: blue;
+}
+.header-right .install-btn {
+  border: 1px solid #b3b3b3;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #fff;
+  background: transparent;
+  font-weight: 600;
+  
+}
+.header-right .login-btn {
+  background: #fff;
+  color: #000;
+  border-radius: 20px;
+  padding: 14px 22px;
+  font-weight: bold;
+  border: none;
+  width: 90px;
 }
 .input-icon{
         border-inline-start: 1px solid var (--essential-subdued);
@@ -132,10 +60,11 @@ cursor: pointer;
 }
 .mainsection{
     background-color: black;
-    height: 77vh;
+    /* height: 77vh; */
     display: flex;
     gap: 5px;
     cursor: pointer;
+    margin-top: 80px;
 }
 .mainsection aside{
     flex-basis: 22%;
@@ -464,6 +393,156 @@ font-size: 14px;
     transform:  scale(1.05);
 }
 
+ header{
+            position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 1000;
+        }
+         .header-right{
+    /* border: 1px solid red; */
+    display: flex;
+  align-items: center;
+  gap: 20px;
+   
+   
+}
+.header-left figure svg.spotify-logo {
+  width: 32px;
+  fill: #1db954; /* Spotify green logo */
+  cursor: pointer;
+}
+.header-right a button {
+  background: transparent;
+  border: none;
+  color: #b3b3b3;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+.header-right a button:hover {
+  color: blue;
+}
+.header-right .install-btn {
+  border: 1px solid #b3b3b3;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #fff;
+  background: transparent;
+  font-weight: 600;
+  
+}
+.header-right .login-btn {
+  background: #fff;
+  color: #000;
+  border-radius: 20px;
+  padding: 14px 22px;
+  font-weight: bold;
+  border: none;
+  width: 90px;
+}
+ .header-left{
+            /* border: 2px solid red; */
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+        }
+       
+
+.header-left>figure{
+    padding: 5px;
+    display: flex;
+  align-items: center;
+  
+}
+.header-left>figure>svg{
+fill: #fff;
+width: 32px;
+cursor: pointer;
+/* background-color: none; */
+}
+.home-icon{
+    width: 55px;
+    height: 50px;
+border-radius: 50%;
+background-color: #242424;
+display: flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+
+ transition: all 0.3s ease;
+}
+.home-icon:hover{
+ transform: scale(1.05);
+ 
+}
+.home-icon>svg:nth-child(1){
+    width: 25px;
+    fill: white;
+}
+.search-box i{
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: #fff;
+    padding-top: 18px;
+    padding-left: 15px;
+   
+}
+.search-box input::placeholder{
+    color: #ccc;
+    font-size: 18px;
+    padding: 20px;
+}
+.header-left form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    
+}
+.search-box>svg:nth-child(1){
+    position: absolute;
+    fill: #fff;
+    width: 25px;
+    top: 10px;
+    left: 10px;
+    
+}
+.search-box {
+  position: relative;
+  width: 420px;   /* 👈 ye missing tha */
+}
+
+.search-box input{
+    width: 100%;
+    height: 50px;
+    border-radius: 25px;
+    /* border: 1px solid #fff; */
+    padding-left: 40px;
+    background-color: #242424;
+   display: flex;
+   color: white;
+   font-size: 18px;
+}
+.search-box{
+    /* border: 2px solid white; */
+    border-radius: 25px;
+    /* border: 1px solid #ccc; */
+    position: relative;
+    display: flex;
+    
+}
 
 
 
